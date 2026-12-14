@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: magicpin-vera-bot
+    runtime: docker
+    plan: starter
+    healthCheckPath: /v1/healthz
+    envVars:
+      - key: LLM_PROVIDER
+        value: openai
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        value: ""
+      - key: LLM_TIMEOUT_SEC
+        value: "14.0"
