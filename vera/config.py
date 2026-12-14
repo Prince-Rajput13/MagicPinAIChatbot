@@ -42,7 +42,7 @@ class Settings:
         defaults = {
             "openai": "gpt-4o-mini",
             "anthropic": "claude-3-5-sonnet-20241022",
-            "gemini": "gemini-2.0-flash",
+            "gemini": "gemini-3.8-flash",
             "deepseek": "deepseek-chat",
             "groq": "llama-3.3-70b-versatile",
             "openrouter": "openai/gpt-4o-mini",

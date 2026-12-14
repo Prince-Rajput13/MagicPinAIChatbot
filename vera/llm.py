@@ -103,7 +103,7 @@ class AsyncLLMClient:
                     "contents": [{"parts": [{"text": user}]}],
                     "generationConfig": {
                         "temperature": 0.0,
-                        "maxOutputTokens": 600,
+                        "maxOutputTokens": 2048,
                         "responseMimeType": "application/json",
                     },
                 },
